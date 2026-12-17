@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#100e10">
+  <title>오드아이 마케팅 실행안 | 김유나</title>
+  <meta name="description" content="오드아이의 첫 30일. 채널별 마케팅, 크리에이터 협업과 선택형 AI 숏드라마 제작 제안.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></symbol>
+  <symbol id="tri" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 16h18"/></symbol>
+</svg>
+<header id="top">
+ <div class="wide bar">
+  <a class="brand" href="#home" aria-label="오드아이 첫 화면"><img src="assets/mark.svg" alt="">ODD I</a>
+  <nav id="nav" aria-label="브리핑 목차">
+   <a href="#home">개요</a><a href="#marketing">채널 전략</a><a href="#creators">크리에이터 영입</a><a href="#production">AI 숏드라마</a><a href="#roadmap">30일 계획</a>
+  </nav>
+  <div class="utility"><button id="mode" aria-pressed="false"><svg><use href="#screen"/></svg><span>발표 모드</span></button>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="목차 열기"><svg><use href="#menu"/></svg></button></div>
+ </div>
+</header>
+<main>
+ <section id="home" aria-labelledby="cover">
+  <img class="heroArt" src="assets/invitation.webp" fetchpriority="high" alt="백발에 푸른 눈과 금빛 눈을 가진 단장이 관객에게 붉은 초대장을 건넨다.">
+  <div class="wide coverLayout">
+   <div class="coverText">
+    <div class="eyebrow">MARKETING BRIEFING</div>
+    <h1 id="cover">오드아이<br>마케팅 실행안<span>.</span></h1>
+    <p>숏폼에서 만난 캐릭터를 다시 찾아오게 만드는<br>오드아이의 첫 30일을 제안합니다.</p>
+    <div class="actions"><a class="cta" href="#marketing">실행안 보기<svg class="down"><use href="#arrow"/></svg></a>
+    <button class="watch" data-demo><svg><use href="#tri"/></svg>숏드라마 체험</button></div>
+   </div>
+   <div class="coverBase"><div>김유나 <i></i> <time datetime="2026-12-18">2026. 12. 18</time></div><div class="credit">AI 콘셉트 시안 <i></i> 자정의 초대장</div></div>
+  </div>
+ </section>
+ <section id="marketing" class="paper" aria-labelledby="mTitle">
+  <div class="wide inner">
+   <div class="eyebrow">01 &nbsp; / &nbsp; CHANNEL STRATEGY</div>
+   <h2 id="mTitle">첫 장면에서 팬이 답하고 싶게 만듭니다</h2>
+   <p class="lead">판타지 로맨스와 캐릭터 대화를 즐기는 성인 팬이 첫 타깃입니다. 인스타그램과 유튜브에서 먼저 반응을 확인합니다.</p>
+   <div class="channelGrid">
+    <div class="channels" role="group" aria-label="채널별 운영안">
+     <button aria-pressed="true" data-channel="0">인스타그램<small>릴스와 투표</small></button>
+     <button aria-pressed="false" data-channel="1">유튜브<small>쇼츠와 연재</small></button>
+     <button aria-pressed="false" data-channel="2">틱톡<small>반응 실험</small></button>
+     <button aria-pressed="false" data-channel="3">X<small>팬덤과 설정</small></button>
+     <button aria-pressed="false" data-channel="4">디시인사이드<small>취향 조사</small></button>
+    </div>
+    <article id="channelText" aria-live="polite"></article>
+    <figure class="phone">
+     <img src="assets/master.webp" alt="세로형 콘텐츠 예시 속 단장">
+     <figcaption><small id="format"></small><strong id="hook"></strong></figcaption>
+    </figure>
+   </div>
+   <p class="footnote"><b>유입 경로</b> 채널별 전용 링크에서 연령 확인을 마치면 예고편 속 장면으로 바로 연결합니다. 공개 전에는 내부 테스트로 동선을 확인합니다.</p>
+  </div>
+ </section>
+ <section id="creators" aria-labelledby="cTitle">
+  <div class="wide inner">
+   <div class="eyebrow">02 &nbsp; / &nbsp; CREATOR PARTNERSHIPS</div>
+   <h2 id="cTitle">팬들이 기다리는 한 장면으로 협업을 제안합니다</h2>
+   <p class="lead">첫 연락부터 원본 전달, 검수, 공개 후 리포트까지 제가 한 창구에서 관리하겠습니다.</p>
+   <div class="steps" role="group" aria-label="영입 단계별 상세">
+    <button data-step="0" aria-pressed="true">후보 발굴</button><button data-step="1" aria-pressed="false">콜드메일 예시</button><button data-step="2" aria-pressed="false">회신과 미팅</button><button data-step="3" aria-pressed="false">제작과 공개</button>
+   </div>
+   <div id="stepsContent">
+    <article class="step">
+     <div><small>첫 달 목표</small><h3>후보 30팀 중<br>10팀에 맞춤 제안</h3><p>유튜브와 인스타그램에서 ‘다크 판타지’, ‘상황극’, ‘AI 단편’으로 검색합니다. 최근 게시물 10개에서 같은 캐릭터를 다시 보고 싶다는 반응을 찾습니다.</p></div>
+     <dl>
+      <dt>작품을 함께 만들 팀</dt><dd>숏드라마 감독, AI 영상 작가, 일러스트레이터 중 직접 만든 캐릭터와 반복되는 이야기가 있는 팀을 찾습니다.</dd>
+      <dt>직접 체험을 보여줄 팀</dt><dd>스토리 게임 스트리머와 버추얼 크리에이터에게 첫 선택을 맡기고, 팬이 다른 결말에 도전할 수 있게 합니다.</dd>
+      <dt>우선순위를 정하는 기준</dt><dd>후속편을 묻는 댓글, 선택에 따라 달라질 장면, 권리자를 확인할 수 있는 작품, 공개된 협업 창구를 기록합니다.</dd>
+     </dl>
+    </article>
+    <article class="step" hidden>
+     <div><small>가상 채널 대상 발송 예시</small><h3>첫 답장은 짧게,<br>원본은 합의 후에</h3><p>채널마다 작품명과 장면을 직접 바꿉니다. 관심을 보이면 한 장짜리 구성안과 공개 가능한 협업 조건을 보냅니다.</p><button class="textButton" id="copy">메일 문안 복사 <span>↗</span></button></div>
+     <div class="letter" id="mail"><h4>〈밤의 극장〉에서 관객이 초대장을 거절한다면?</h4>
+      <p>안녕하세요, 달빛극장님. 오드아이의 김유나입니다.</p>
+      <p>〈밤의 극장〉에서 단장이 마지막 관객에게만 표를 건네는 장면이 기억에 남았습니다. 그 표를 거절했다면 단장이 처음으로 객석까지 내려왔을까요?</p>
+      <p>팬들이 두 결말을 골라 볼 수 있는 짧은 외전을 제안드립니다. 저희가 선택지와 장면 구성을 먼저 준비하고, 제작 범위와 정산 조건을 함께 정한 뒤 진행하고 싶습니다.</p>
+      <p>지금은 원본을 보내실 필요가 없습니다. 한 장짜리 기획안을 먼저 보내드려도 될까요?</p><p>감사합니다.<br>김유나 드림</p>
+     </div>
+    </article>
+    <article class="step" hidden>
+     <div><small>연락 관리 예시</small><h3>모든 연락에<br>다음 할 일을 남깁니다</h3><p>채널명, 작품 링크, 제안 장면, 첫 연락일, 회신 상태, 담당자, 다음 연락일, 합의 내용을 한 표에 기록합니다.</p><p class="record">달빛극장 &nbsp; / &nbsp; 관심 회신<br>김유나 &nbsp; / &nbsp; 오늘 중 외전 구성안 전달</p></div>
+     <dl>
+      <dt>첫 연락 후 4영업일</dt><dd>회신이 없으면 다른 결말을 한 줄 덧붙여 한 번만 재연락합니다. 거절하거나 계속 답이 없으면 연락을 마칩니다.</dd>
+      <dt>관심 회신 후 1영업일 이내</dt><dd>구성안과 미팅 가능 시간 두 개를 안내합니다. 보류한 팀은 상대가 동의한 날짜에만 다시 연락합니다.</dd>
+      <dt>20분 미팅과 당일 정리</dt><dd>5분은 창작자의 목표, 10분은 장면과 사용 범위, 5분은 일정과 정산 쟁점에 씁니다. 합의 내용과 양측 담당자, 마감일을 당일에 정리해 보냅니다.</dd>
+     </dl>
+    </article>
+    <article class="step" hidden>
+     <div><small>파트너 운영</small><h3>한 편을 공개한 뒤<br>다음 편을 함께 결정합니다</h3><p>창작자가 여러 담당자를 찾아다니지 않도록 제가 피드백을 모으고, 단계마다 승인한 버전과 날짜를 기록합니다.</p></div>
+     <dl>
+      <dt>제작 전 사용 범위 확정</dt><dd>원작, 음원, 출연자 동의와 AI 변형 허용 범위를 서면으로 확인합니다. 얼굴과 음성의 채팅 활용, 다른 작품 출연은 따로 협의합니다.</dd>
+      <dt>비공개 시안과 최종 승인</dt><dd>공개 기간과 지역, 작품 수익 배분, 추천 수수료 중복 여부, 정산일을 합의합니다. 지정 경로로 원본을 받아 검수본을 공유하고 최종 승인 후 게시합니다.</dd>
+      <dt>공개 7일 후 첫 리포트</dt><dd>전용 링크 유입, 결말별 선택 수, 다음 화 시작 수를 공유합니다. 결제 기능을 열었다면 구매와 환불도 확인하고 다음 작품을 제안합니다.</dd>
+     </dl>
+    </article>
+   </div>
+  </div>
+ </section>
+ <section id="production" aria-labelledby="pTitle">
+  <div class="wide inner">
+   <div class="eyebrow">03 &nbsp; / &nbsp; AI SHORT DRAMA</div>
+   <h2 id="pTitle">한 장의 초대장, 두 가지 결말</h2>
+   <p class="lead">첫 제작 예시 〈자정의 초대장〉은 단장 한 명과 극장 한 곳으로 시작합니다. 공통 장면은 한 번만 제작합니다.</p>
+   <div class="studio">
+    <button class="poster" data-demo aria-label="자정의 초대장 선택형 이야기 체험">
+     <img src="assets/invitation.webp" alt=""><span class="posterText"><small>오리지널 파일럿</small>자정의 초대장</span>
+     <span class="play"><svg><use href="#tri"/></svg></span>
+    </button>
+    <ol class="process">
+     <li><b>대본과 선택지</b><p>공통 도입 12초에 단장이 표를 건넵니다. 수락과 거절에 따라 서로 다른 8초짜리 결말을 붙입니다.</p></li>
+     <li><b>캐릭터 기준 이미지</b><p>ChatGPT로 정면과 측면 이미지를 만듭니다. 눈 색, 백발, 장갑, 초대장을 맞춘 뒤 세로 9:16으로 구도를 잡습니다.</p></li>
+     <li><b>장면별 영상 생성과 편집</b><p>Kling에 기준 컷을 넣어 시선과 손짓을 따로 생성합니다. CapCut에서 4초 단위로 잘라 대사와 효과음, 자막을 맞춥니다.</p></li>
+     <li><b>검수와 배포</b><p>손과 눈의 일관성, 분기별 대사, 음원과 AI 표시 기준을 확인합니다. 재생성 횟수와 제작 시간, 비용을 기록합니다.</p></li>
+    </ol>
+   </div>
+   <p class="footnote"><b>체험 범위</b> 그림과 미리 작성한 대사로 선택 후의 변화를 보여주는 시안입니다. 영상 제작과 실시간 AI 대화는 후속 단계입니다.</p>
+  </div>
+ </section>
+ <section id="roadmap" class="paper" aria-labelledby="rTitle">
+  <div class="wide inner">
+   <div class="eyebrow">04 &nbsp; / &nbsp; ACTION PLAN</div>
+   <h2 id="rTitle">첫 30일, 한 편으로 확인할 것들</h2>
+   <p class="lead">첫 달에는 작품 한 편을 끝까지 운영하면서 팬이 돌아오는 이유와 창작자가 협업을 망설이는 이유를 찾겠습니다.</p>
+   <div class="plan">
+    <div><span>01–07일</span><strong>준비</strong><p>후보 30팀을 찾고 단장과 극장의 기준 이미지, 결말 두 가지를 확정합니다.</p><b>후보표와 장면 구성안</b></div>
+    <div><span>08–14일</span><strong>첫 접촉</strong><p>우선순위 10팀에 개별 제안을 보내고 자체 파일럿과 예고편 두 버전을 만듭니다.</p><b>제안 10건과 시안 1편</b></div>
+    <div><span>15–21일</span><strong>체험</strong><p>회신한 팀과 미팅을 진행합니다. 공개 승인을 받은 콘텐츠로 첫 선택과 다음 화 진입을 확인합니다.</p><b>미팅 2건 목표와 체험 기록</b></div>
+    <div><span>22–30일</span><strong>판단</strong><p>창작자별 진행 상황과 실제 제작비를 정리합니다. 관찰 기간 7일을 채운 이용자의 재방문을 봅니다.</p><b>후속 협업안과 결과 보고</b></div>
+   </div>
+   <div class="planEnd"><p>모든 수치는 첫 달 제안 목표입니다. 서비스 공개 전에는 성인 대상 비공개 시연으로 대체하고, 실제 유입과 재방문은 공개 후 측정합니다.</p>
+    <button id="metrics" class="outline">성과 판단 기준 <svg><use href="#arrow"/></svg></button></div>
+   <div class="footer"><span>ODD I &nbsp; / &nbsp; 김유나</span><a href="#home">처음으로 ↑</a></div>
+  </div>
+ </section>
+</main>
+<div class="controls" hidden>
+ <button id="prev" aria-label="이전 항목"><svg class="back"><use href="#arrow"/></svg></button><span id="count" aria-live="polite"></span>
+ <button id="next" aria-label="다음 항목"><svg><use href="#arrow"/></svg></button>
+</div>
+<dialog id="story" aria-labelledby="storyTitle">
+ <button class="close" aria-label="체험 닫기" data-close><svg><use href="#close"/></svg></button>
+ <div class="scene"><img src="assets/master.webp" alt="관객에게 말을 건네는 단장"></div>
+ <div class="lines">
+  <small>선택형 이야기 시안</small><h2 id="storyTitle">자정의 초대장</h2>
+  <div id="exchange" aria-live="polite"></div>
+ </div>
+</dialog>
+<dialog id="results" aria-labelledby="metricsTitle">
+ <button class="close" aria-label="판단 기준 닫기" data-close><svg><use href="#close"/></svg></button>
+ <div class="metricBody">
+  <small>첫 달 운영 지표</small><h2 id="metricsTitle">어디서 멈추는지 확인합니다</h2>
+  <dl>
+   <dt>유입 후 첫 선택</dt><dd>전용 링크로 들어온 순방문자 중 첫 선택을 완료한 비율입니다. 낮으면 인증 전후의 이탈과 예고편에서 약속한 장면이 바로 나오는지 확인합니다.</dd>
+   <dt>다음 화 시작과 재방문</dt><dd>1화 시작자 중 직접 2화를 누른 비율과 첫 체험 후 7일 안에 다시 온 비율을 따로 봅니다. 2화가 없을 때는 알림 신청을 별도로 집계합니다.</dd>
+   <dt>파트너 협업</dt><dd>연락한 팀 중 관심 회신, 실제 미팅, 제작 합의까지 진행한 팀 수를 구분합니다. 처음 10팀에서 관심 회신이 없으면 추가 발송 전에 대상과 제안 장면을 바꿉니다.</dd>
+   <dt>다음 달 투자 판단</dt><dd>채널별로 같은 기간의 방문자 수와 선택률을 함께 봅니다. 표본이 작으면 재시험합니다. 유료화 이후에는 환불, 수수료, 창작자 정산과 제작·운영비를 뺀 금액까지 확인합니다.</dd>
+  </dl>
+ </div>
+</dialog>
+</body>
+</html>
