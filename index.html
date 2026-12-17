@@ -15,7 +15,6 @@
 <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
   <symbol id="screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></symbol>
-  <symbol id="tri" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
   <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
   <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 16h18"/></symbol>
 </svg>
@@ -37,8 +36,7 @@
     <div class="eyebrow">MARKETING BRIEFING</div>
     <h1 id="cover">오드아이<br>마케팅 실행안<span>.</span></h1>
     <p>숏폼에서 만난 캐릭터를 다시 찾아오게 만드는<br>오드아이의 첫 30일을 제안합니다.</p>
-    <div class="actions"><a class="cta" href="#marketing">실행안 보기<svg class="down"><use href="#arrow"/></svg></a>
-    <button class="watch" data-demo><svg><use href="#tri"/></svg>숏드라마 체험</button></div>
+    <div class="actions"><a class="cta" href="#marketing">실행안 보기<svg class="down"><use href="#arrow"/></svg></a></div>
    </div>
    <div class="coverBase"><div>김유나 <i></i> <time datetime="2026-12-18">2026. 12. 18</time></div><div class="credit">AI 콘셉트 시안 <i></i> 자정의 초대장</div></div>
   </div>
@@ -116,10 +114,10 @@
    <h2 id="pTitle">한 장의 초대장, 두 가지 결말</h2>
    <p class="lead">첫 제작 예시 〈자정의 초대장〉은 단장 한 명과 극장 한 곳으로 시작합니다. 공통 장면은 한 번만 제작합니다.</p>
    <div class="studio">
-    <button class="poster" data-demo aria-label="자정의 초대장 선택형 이야기 체험">
-     <img src="assets/invitation.webp" alt=""><span class="posterText"><small>오리지널 파일럿</small>자정의 초대장</span>
-     <span class="play"><svg><use href="#tri"/></svg></span>
-    </button>
+    <figure class="poster">
+     <img src="assets/invitation.webp" alt="단장이 관객에게 붉은 초대장을 건네는 장면">
+     <figcaption class="posterText"><small>AI 콘셉트 시안</small>자정의 초대장</figcaption>
+    </figure>
     <ol class="process">
      <li><b>대본과 선택지</b><p>공통 도입 12초에 단장이 표를 건넵니다. 수락과 거절에 따라 서로 다른 8초짜리 결말을 붙입니다.</p></li>
      <li><b>캐릭터 기준 이미지</b><p>ChatGPT로 정면과 측면 이미지를 만듭니다. 눈 색, 백발, 장갑, 초대장을 맞춘 뒤 세로 9:16으로 구도를 잡습니다.</p></li>
@@ -127,7 +125,6 @@
      <li><b>검수와 배포</b><p>손과 눈의 일관성, 분기별 대사, 음원과 AI 표시 기준을 확인합니다. 재생성 횟수와 제작 시간, 비용을 기록합니다.</p></li>
     </ol>
    </div>
-   <p class="footnote"><b>체험 범위</b> 그림과 미리 작성한 대사로 선택 후의 변화를 보여주는 시안입니다. 영상 제작과 실시간 AI 대화는 후속 단계입니다.</p>
   </div>
  </section>
  <section id="roadmap" class="paper" aria-labelledby="rTitle">
@@ -151,14 +148,6 @@
  <button id="prev" aria-label="이전 항목"><svg class="back"><use href="#arrow"/></svg></button><span id="count" aria-live="polite"></span>
  <button id="next" aria-label="다음 항목"><svg><use href="#arrow"/></svg></button>
 </div>
-<dialog id="story" aria-labelledby="storyTitle">
- <button class="close" aria-label="체험 닫기" data-close><svg><use href="#close"/></svg></button>
- <div class="scene"><img src="assets/master.webp" alt="관객에게 말을 건네는 단장"></div>
- <div class="lines">
-  <small>선택형 이야기 시안</small><h2 id="storyTitle">자정의 초대장</h2>
-  <div id="exchange" aria-live="polite"></div>
- </div>
-</dialog>
 <dialog id="results" aria-labelledby="metricsTitle">
  <button class="close" aria-label="판단 기준 닫기" data-close><svg><use href="#close"/></svg></button>
  <div class="metricBody">

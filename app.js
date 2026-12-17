@@ -124,37 +124,6 @@ window.addEventListener("load",() => {
   if (i >= 0) go(i); else track();
 });
 
-// A local, scripted story. No analytics, account or model calls.
-const paths = {
-  start:["공연이 끝난 극장. 처음 만난 단장이 내 이름이 적힌 초대장을 건넨다.", "“어제도 왔잖아요. 기억 안 나요?”", [["A　초대장을 받는다","take"],["B　표를 거절하고 돌아선다","leave"]]],
-  take:["결말 A　손에 닿자 표 뒷면에 내 글씨가 번진다. ‘내일의 나에게. 이번엔 꼭 저 사람 이름을 물어봐.’", "“이번에는 뭘 물어보시려고요?”", [["당신 이름이 뭐예요?","name"],["다시 선택하기","start"]]],
-  leave:["결말 B　단장이 무대에서 뛰어 내려온다. 처음으로 그의 웃음이 사라졌다.", "“잠깐만요. 여태 당신이 표를 거절한 적은 한 번도 없었는데.”", [["우리가 몇 번이나 만났는데요?","count"],["다시 선택하기","start"]]],
-  name:["그가 대답하는 순간, 어제의 기억이 잠깐 돌아왔다. 분명히 내가 그에게 이름을 지어 주고 있었다.", "“이번엔 잊지 않겠다고 약속해요.”", [["내가 왜 매번 잊는 거죠?","secret"]]],
-  count:["그가 안주머니에서 표 한 뭉치를 꺼냈다. 모두 오늘 날짜다.", "“아흔아홉 번이요. 이번이 마지막이고.”", [["왜 날짜는 전부 오늘이에요?","secret"]]],
-  secret:["두 번째 답장으로 단서를 찾았다. 표를 가진 사람이 자정마다 같은 날을 반복한다. 단장도 누군가에게 표를 받았던 걸까?", "“오늘은 당신이 제게 표를 줄 차례예요.”", [["숨은 선택　단장에게 초대장을 건넨다","end"],["처음부터 다시 보기","start"]]],
-  end:["숨은 결말　단장이 객석에 앉고, 내 손에 검은 장갑이 씌워진다. 자정이 지나자 그가 처음 보는 눈으로 나를 올려다봤다.", "이번엔 내가 먼저 말을 건넸다. “어제도 왔잖아요. 기억 안 나요?”", [["다른 결말 보기","start"],["체험 마치기","close"]]]
-};
-const story = $("#story");
-function scene(key) {
-  if (key === "close") {story.close();return;}
-  const [line,quote,choices] = paths[key];
-  const text = document.createElement("p");
-  const caption = document.createElement("h3");
-  text.textContent = line; caption.textContent = quote;
-  const footer = document.createElement("small");
-  footer.textContent = "콘셉트 이미지와 미리 쓴 대사로 구성한 체험입니다.";
-  $("#exchange").replaceChildren(text,caption,...choices.map(([label,to]) => {
-    const b = document.createElement("button");
-    b.textContent = label;
-    b.addEventListener("click",() => scene(to));
-    return b;
-  }),footer);
-  story.scrollTop = 0;
-  if (story.open) $("#exchange button").focus({preventScroll:true});
-}
-all("[data-demo]").forEach(b => b.addEventListener("click",() => {
-  scene("start"); story.showModal(); story.scrollTop = 0;
-}));
 $("#metrics").addEventListener("click",() => $("#results").showModal());
 all("[data-close]").forEach(b => b.addEventListener("click",() => b.closest("dialog").close()));
 all("dialog").forEach(d => d.addEventListener("click", e => {
