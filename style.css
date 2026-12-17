@@ -19,7 +19,7 @@ header{height:var(--bar);background:#100e10f7;position:sticky;top:0;z-index:5;bo
 .brand,.utility,nav,#mode,.actions,.cta,.coverBase,.coverBase>div,.eyebrow,.outline,.footer,.controls,.planEnd{display:flex;align-items:center}
 .brand{gap:9px;font-size:27px;letter-spacing:-.045em;font-weight:880;line-height:1;white-space:nowrap}
 .brand img{width:38px}
-nav{gap:clamp(20px,3.1vw,52px);height:100%}
+nav{gap:clamp(16px,2.35vw,44px);height:100%}
 nav a{font-size:15px;color:#bab5b8;height:100%;display:flex;align-items:center;font-weight:540;position:relative;white-space:nowrap}
 nav a[aria-current],nav a:hover{color:#fff}
 nav a[aria-current]:after{content:"";position:absolute;bottom:0;height:2px;width:100%;background:var(--cherry)}
@@ -230,7 +230,7 @@ dialog h2{font-size:clamp(27px,3vw,39px)}
 }
 @media(max-width:1100px){
  .wide{width:89%}
- nav{gap:22px}
+ nav{gap:16px}
  .step{gap:6%}
  .coverText p{font-size:18px}
 }
@@ -302,6 +302,41 @@ dialog h2{font-size:clamp(27px,3vw,39px)}
 }
 @media(max-width:380px){.utility{gap:12px}.actions>*{font-size:14px}.steps{gap:3px 13px}.steps button{font-size:14px}}
 @media(prefers-reduced-motion:no-preference){dialog[open],.step:not([hidden]){animation:appear .24s ease-out}@keyframes appear{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}}
+#cases{background:linear-gradient(135deg,#1d161a,#100f12 75%)}
+.compare,.adTest{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-top:40px}
+.compare article{border-top:1px solid #ffffff52;padding-top:24px;display:flex;flex-direction:column}
+.compare .adapt{padding:14px 0 0;border-top:1px solid var(--line);margin:20px 0;color:var(--fg)}
+.adapt b{color:var(--accent);margin-right:9px}
+.references{display:flex;gap:8px 22px;flex-wrap:wrap;margin-top:auto}
+.references a,#ads .footnote a{font-size:14px;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.references a{color:#d6d0d4}
+.references a:hover,#ads .footnote a:hover{color:var(--accent)}
+#ads{background:#f1e9e5}
+.adTest{grid-template-columns:45fr 49fr;align-items:stretch}
+.scripts{display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(ellipse at top right,#5b1524,transparent 72%),#1b151b;color:#fff;padding:clamp(22px,2.35vw,40px);border-radius:12px}
+.scripts small{color:#ff9096;font-weight:650;font-size:15px}
+.scripts strong{line-height:1.4;display:block;font-size:clamp(21px,1.77vw,32px);margin-top:5px;letter-spacing:-.035em}
+.scripts div+div{margin-top:20px}
+.scripts p{border-top:1px solid #fff3;padding-top:17px;margin-top:20px;color:#e0d7dc;font-size:clamp(15px,1.07vw,18px)}
+@media(min-width:901px) and (max-height:850px){
+ .present :is(.compare,.adTest){margin-top:20px}
+ .present .compare article{padding-top:15px}
+ .present .compare h3{margin-bottom:10px;font-size:26px}
+ .present .compare p{line-height:1.55}
+ .present .compare .adapt{margin:12px 0;padding-top:10px}
+ .present .adTest dd{line-height:1.48}
+ .present .scripts{padding:22px}
+}
+@media(max-width:960px) and (min-width:901px){
+ nav a{font-size:14px}
+ nav{gap:13px}
+ .bar{gap:10px}
+}
+@media(max-width:900px){
+ .compare,.adTest{grid-template-columns:1fr;gap:32px;margin-top:26px}
+ .compare article{padding-top:18px}
+ .references{gap:8px 16px}
+}
 @media print{
  @page{size:A4 landscape;margin:12mm}
  body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
