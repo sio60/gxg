@@ -6,20 +6,10 @@ const nav = $("#nav");
 const pages = all("#nav a");
 const toggle = $("#mode");
 const menu = $("#menuBtn");
-const steps = all("[data-step]");
-const panels = all(".step");
-function selectStep(index) {
-  steps.forEach((btn, i) => btn.setAttribute("aria-pressed", String(i === index)));
-  panels.forEach((panel, i) => panel.hidden = i !== index);
-}
-steps.forEach((btn, i) => btn.addEventListener("click", () => {
-  selectStep(i);
-}));
-all("[data-detail]").forEach(btn => btn.addEventListener("click", () => {
-  selectStep(Number(btn.dataset.detail));
+$("#moreMail").addEventListener("click", () => {
   $("#details").showModal();
   $("#details").scrollTop = 0;
-}));
+});
 $("#copy").addEventListener("click", async e => {
   const btn = e.currentTarget;
   try {
@@ -35,7 +25,7 @@ $("#copy").addEventListener("click", async e => {
   setTimeout(() => btn.textContent = "메일 문안 복사 ↗",3000);
 });
 
-// The presentation and scrolling views share the same sections and tab states.
+// The presentation and scrolling views share the same sections and navigation.
 let present = false;
 let current = 0;
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
