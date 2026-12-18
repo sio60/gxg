@@ -318,7 +318,7 @@ dialog h2{font-size:clamp(27px,3vw,39px)}
  .present .compare article{padding-top:15px}
  .present .compare h3{margin-bottom:10px;font-size:26px}
  .present .compare p{line-height:1.55}
- .present .compare .adapt{margin:12px 0;padding-top:10px}
+ .present .compare .adapt{margin:0 0 12px;padding-top:10px}
  .present .adTest dd{line-height:1.48}
  .present .scripts{padding:22px}
 }
@@ -361,8 +361,16 @@ h2{text-wrap:balance}
  #outreach .step h3 br{display:block}
  #outreach .step h3 br:after{content:" "}
 }
-.compare .adapt{margin-top:auto}
-.compare .adapt b{margin-right:12px}
+.compare .adapt{margin-top:0}
+.compare .adapt b{display:block;margin-bottom:6px}
+@media(min-width:901px){
+ .compare{grid-template-rows:repeat(5,auto);row-gap:0}
+ .compare article{display:grid;grid-row:1 / span 5;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}
+ .compare .references{align-items:flex-start}
+ .present .compare .adapt{margin-top:0}
+ .present .compare article p:not(.adapt){margin-bottom:16px}
+}
+
 .compare article p:not(.adapt){margin-bottom:22px}
 .compare .references{margin-top:0}
 .compare h3{font-size:clamp(27px,2.6vw,45px)}
@@ -435,6 +443,41 @@ h2{text-wrap:balance}
  .routes article{padding-top:15px;gap:6px 12px}
 }
 @media(max-width:610px){.routes{grid-template-columns:1fr}}
+#production{background:radial-gradient(ellipse 55% 88% at 73% 50%,#501a28,transparent 78%),linear-gradient(125deg,#110e12,#1f1219)}
+.reelLayout{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;align-items:center;gap:28px 7%}
+.reelIntro{align-self:end}
+.reelSteps{align-self:start}
+.reel{position:relative;grid-column:2;grid-row:1/span 2;justify-self:center;aspect-ratio:9/16;width:min(100%,37svh,410px);overflow:hidden;border-radius:20px;box-shadow:0 25px 85px #04010887;background:#080509;isolation:isolate;outline:1px solid #ffffff42}
+.reel video,.reelStart{display:block;width:100%;height:100%;object-fit:contain}
+.reelStart{position:absolute;inset:0;text-align:left;color:white;background:linear-gradient(#05030980,transparent 21%,transparent 54%,#040109ef);z-index:1}
+.reelStart:focus-visible{outline-offset:-5px;border-radius:inherit}
+.reelBadge,.reelLabel{position:absolute;left:8%}
+.reelBadge{top:5%;font-weight:700;letter-spacing:.09em;font-size:clamp(10px,.84vw,14px)}
+.reelIcon{position:absolute;display:grid;place-items:center;top:55%;left:50%;transform:translate(-50%,-50%);border-radius:50%;width:clamp(54px,7svh,78px);aspect-ratio:1;border:1px solid #fffc;background:#12091170;backdrop-filter:blur(8px);transition:background .22s}
+.reelStart:hover .reelIcon{background:#bf2446}
+.reelIcon svg{width:48%;height:48%;fill:currentColor;stroke:none}
+.reelLabel{bottom:6%;display:grid;gap:5px}
+.reelLabel strong{font-size:clamp(22px,1.94vw,36px);letter-spacing:-.045em;line-height:1.25}
+.reelLabel span{font-size:clamp(13px,1vw,16px);color:#f3dade}
+.reelNote{border-top:1px solid var(--line);margin-top:21px;padding-top:13px;font-size:15px;color:#ff8d99;font-weight:640}
+.reelNote span{font-weight:450;color:var(--sub)}
+@media(min-width:901px){
+ .present .reel{width:min(100%,calc((100svh - var(--bar) - 130px) * .5625))}
+ .reelIntro .lead{max-width:35em}
+ .present .reelLayout{row-gap:22px}
+}
+@media(min-width:901px) and (max-height:810px){
+ .present .reelLayout{row-gap:16px}
+ .present .reelNote{margin-top:12px;padding-top:10px;font-size:14px}
+ .present .reelSteps .process li+li{margin-top:9px;padding-top:9px}
+}
+@media(max-width:900px){
+ .reelLayout{grid-template-columns:1fr;grid-template-rows:auto;gap:24px}
+ .reel{width:min(90%,38svh,340px);grid-column:1;grid-row:2}
+ #production{background:radial-gradient(ellipse at 50% 39%,#49121e,transparent 68%),#131014}
+}
+@media print{.reelIcon,.reelLabel span{display:none}}
+
 @media print{
  @page{size:A4 landscape;margin:12mm}
  body{print-color-adjust:exact;-webkit-print-color-adjust:exact}

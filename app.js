@@ -6,6 +6,34 @@ const nav = $("#nav");
 const pages = all("#nav a");
 const toggle = $("#mode");
 const menu = $("#menuBtn");
+const reel = $("#vampire");
+const start = $(".reelStart");
+function stopReel(){
+  reel.pause();
+  if(reel.currentTime) reel.currentTime=0;
+  reel.controls=false;
+  start.hidden=false;
+}
+reel.controls=false;
+start.addEventListener("click", async () => {
+  start.hidden=true;
+  reel.controls=true;
+  if(reel.ended) reel.currentTime=0;
+  try { await reel.play(); }
+  catch { if(!reel.error) stopReel(); }
+});
+reel.addEventListener("ended", () => {
+  reel.controls=false;
+  start.hidden=false;
+});
+reel.addEventListener("error", () => {
+  start.hidden=true;
+  reel.controls=true;
+});
+new IntersectionObserver(entries=>{
+  if(entries[0].intersectionRatio < .15 && !reel.paused) stopReel();
+},{threshold:[.15]}).observe(reel);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)reel.pause()});
 $("#moreMail").addEventListener("click", () => {
   $("#details").showModal();
   $("#details").scrollTop = 0;
@@ -38,6 +66,7 @@ function closeMenu(open = false) {
 menu.addEventListener("click", () => closeMenu(!nav.classList.contains("open")));
 document.addEventListener("click", e => {if (!e.target.closest("header")) closeMenu()});
 function highlight(i) {
+  if(sections[i].id!=="production" && (reel.currentTime || !reel.paused)) stopReel();
   current = i;
   pages.forEach((a,n) => {
     if (n === i) a.setAttribute("aria-current","location");
@@ -93,6 +122,7 @@ document.addEventListener("keydown", e => {
   if ($("dialog[open]") || e.altKey || e.metaKey || e.ctrlKey) return;
   if (e.key === "Escape" && nav.classList.contains("open")) {closeMenu(); menu.focus(); return;}
   if (!present) return;
+  if(document.fullscreenElement || (e.target===reel && !reel.paused)) return;
   switch (e.key) {
     case "Escape": setMode(false); break;
     case "ArrowRight": case "PageDown": advance(1); break;
