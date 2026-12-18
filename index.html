@@ -8,8 +8,8 @@
   <title>오드아이 마케팅 실행안 | 김유나</title>
   <meta name="description" content="오드아이 첫 30일 실행안. 채널별 마케팅과 크리에이터 영입, AI 영상 제작 계획을 제안합니다.">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="app.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="app.js?v=8" defer></script>
 </head>
 <body>
 <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -22,7 +22,7 @@
  <div class="wide bar">
   <a class="brand" href="#home" aria-label="오드아이 첫 화면">오드아이</a>
   <nav id="nav" aria-label="브리핑 목차">
-   <a href="#home">개요</a><a href="#campaign">마케팅</a><a href="#marketing">채널</a><a href="#cases">협찬·이벤트</a><a href="#ads">유료 광고</a><a href="#creators">후보 발굴</a><a href="#outreach">콜드메일</a><a href="#follow">협업 관리</a><a href="#production">AI 제작</a><a href="#roadmap">첫 달</a>
+   <a href="#home">개요</a><a href="#campaign">마케팅</a><a href="#marketing">채널</a><a href="#benchmark">경쟁사</a><a href="#cases">협찬·이벤트</a><a href="#ads">유료 광고</a><a href="#creators">후보 발굴</a><a href="#outreach">콜드메일</a><a href="#follow">협업 관리</a><a href="#production">AI 제작</a><a href="#roadmap">첫 달</a>
   </nav>
   <div class="utility"><button id="mode" aria-pressed="false"><svg><use href="#screen"/></svg><span>발표 모드</span></button>
   <button id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="목차 열기"><svg><use href="#menu"/></svg></button></div>
@@ -80,6 +80,18 @@
    <p class="footnote"><b>매주 금요일</b>채널별 링크를 통해 방문 수, 가입 수, 첫 이용자 수를 비교합니다. 기능 공개 전에는 승인된 소개 자료로 반응을 확인합니다.</p>
   </div>
  </section>
+ <section id="benchmark" aria-labelledby="benchTitle">
+  <div class="wide inner">
+   <div class="eyebrow">01 &nbsp; / &nbsp; 경쟁사 광고 분석</div>
+   <h2 id="benchTitle">경쟁사 광고는 어떤 경험을 먼저 보여줄까요?</h2>
+   <div class="benchGrid">
+    <article><small>제타 · 국내</small><h3>대화가 곧 콘텐츠</h3><p>틱톡과 X에 웃기고 엉뚱한 대화 캡처를 공유하는 ‘망한 제타 대회’를 열었습니다. 2025년 인터뷰에서 신규 이용자 중 유료 광고 유입은 약 30~40%라고 밝혔습니다.</p><div class="benchStat"><strong>5,000+</strong><span>2024년 첫 대회 참여작</span></div><p class="benchTake"><b>적용할 점</b>　시청자가 친구에게 보여주고 싶은 짧은 상황과 대사를 만듭니다.</p><div class="references"><a href="https://zeta-ai.io/ko/announcements/298" target="_blank" rel="noopener noreferrer">제타 공식 행사 ↗</a><a href="https://blog.scatterlab.co.kr/제타의-매력을-세상에-전파하는-팀-131253" target="_blank" rel="noopener noreferrer">마케팅팀 인터뷰 ↗</a></div></article>
+    <article><small>크랙 · 국내</small><h3>크리에이터의 실제 플레이</h3><p>침착맨은 AI와 RPG 세계관을 진행하고, 우왁굳은 팬덤이 익숙한 오디션을 캐릭터챗으로 만들었습니다.</p><div class="benchStat"><strong>+243%</strong><span>캠페인 전 대비 앱 설치 증가</span></div><p class="benchTake"><b>적용할 점</b>　팬이 좋아하는 창작자가 직접 써보는 장면과 실제 이용 화면을 보여줍니다.</p><div class="references"><a href="https://services.google.com/fh/files/misc/2025_winner_8.pdf#page=2" target="_blank" rel="noopener noreferrer">구글 수상 사례집 ↗</a><a href="https://youtu.be/AkB81ztnFs" target="_blank" rel="noopener noreferrer">침착맨 영상 ↗</a></div></article>
+    <article><small>Character.AI · 해외</small><h3>시청자가 이야기의 주인공</h3><p>메타 광고를 수집한 외부 분석에서는 상황을 뒤집는 한 줄의 질문과 창작자의 반응 영상이 확인됩니다.</p><div class="benchStat"><strong>100개</strong><span>해당 분석의 Character.AI 광고 표본</span></div><p class="benchTake"><b>적용할 점</b>　광고에서 하나의 상황을 던지고, 시청자가 답하고 싶게 만듭니다.</p><div class="references"><a href="https://www.sprites.ai/ai-companion-apps/roleplay-app-marketing" target="_blank" rel="noopener noreferrer">해외 광고 표본 분석 ↗</a></div></article>
+   </div>
+   <p class="footnote"><b>자료 기준</b>각 수치는 서로 다른 캠페인·조사 범위입니다. 현재 메타 광고의 집행비와 전환율은 확인되지 않았습니다.</p>
+  </div>
+ </section>
  <section id="cases" aria-labelledby="caseTitle">
   <div class="wide inner">
    <div class="eyebrow">01 &nbsp; / &nbsp; 제타·크랙 사례를 활용한 실행안</div>
@@ -106,21 +118,21 @@
  <section id="ads" class="paper" aria-labelledby="adTitle">
   <div class="wide inner">
    <div class="eyebrow">01 &nbsp; / &nbsp; 유료 광고　·　인스타그램과 유튜브</div>
-   <h2 id="adTitle">어떤 광고를 보고 가입까지 할까요?</h2>
-   <p class="lead">공식 계정에서 반응이 좋았던 이용 영상으로 시작합니다. 국내 만 19세 이상을 대상으로 첫 문구만 다르게 시험합니다.</p>
+   <h2 id="adTitle">영상으로 관심을 끌고, 첫 대화로 연결합니다</h2>
+   <p class="lead">오드아이의 특징인 영상 속 캐릭터와 직접 이야기하는 경험을 보여줍니다. 뱀파이어 쇼츠에 실제 이용 화면을 더한 광고를 시험합니다.</p>
    <div class="adTest">
-    <div class="scripts">
-     <div><small>A　/　캐릭터 대화에 관심 있는 사람</small><strong>“내 취향에 맞는 AI 캐릭터, 어떻게 찾을까?”</strong></div>
-     <div><small>B　/　숏드라마에 관심 있는 사람</small><strong>“드라마를 보고 나서 주인공과 얘기해 본다면?”</strong></div>
-     <p>공통 영상　작품과 캐릭터를 고르는 실제 화면<br>마지막 문구　“오드아이에서 내 취향 찾기”</p>
+    <div class="scripts adCreative">
+     <div><small>A　/　캐릭터 등장 → 대화</small><strong>“자정에 이 사람이 찾아온다면?”</strong><p>0–7초 망토 등장 쇼츠　→　7–11초 실제 첫 대화 화면　→　오드아이에서 대화 시작</p></div>
+     <div><small>B　/　대화 → 캐릭터 등장</small><strong>“자정에 이 사람이 찾아온다면?”</strong><p>0–4초 같은 대화 화면·답장　→　4–11초 등장 쇼츠　→　같은 대화 시작 버튼</p></div>
+     <p class="creativeNote">15초 세로 광고 구성 제안 · 자막과 배경음악<br>제품 공개 후 실제 구현된 화면으로 완성합니다.</p>
     </div>
     <dl>
-     <dt>메타 광고로 릴스부터 시험합니다</dt><dd>두 문구에 각각 하루 평균 1만 5천 원씩, 7일간 최대 21만 원을 제안합니다. 노출 대상과 연결 페이지는 같습니다.</dd>
-     <dt>가입 한 명에 얼마가 들었나요?</dt><dd>광고비를 해당 링크에서 가입한 사람 수로 나눕니다. 예를 들어 10만 5천 원에 70명이면 한 명당 1,500원입니다.</dd>
-     <dt>유튜브 광고는 언제 시작할까요?</dt><dd>가입 후 첫 시청이나 대화까지 이어진 문구로 유튜브 쇼츠 광고를 별도 제안합니다. 가입이 적으면 더 쓰기 전에 가입 절차부터 점검합니다.</dd>
+     <dt>7일간 최대 21만 원을 제안합니다</dt><dd>19세 이상, 동일한 노출 조건으로 두 영상에 10만 5천 원씩 배정합니다. 문구·영상 길이는 같게 두고 등장과 대화의 순서만 비교합니다.</dd>
+     <dt>가입보다 첫 이용을 함께 봅니다</dt><dd>광고별 링크로 방문 → 가입 → 첫 영상·첫 대화를 기록합니다. 조회수가 높아도 가입 또는 첫 이용이 적으면 추가 집행을 보류합니다.</dd>
+     <dt>우리만의 광고를 확장합니다</dt><dd>반응이 좋은 구성으로 로맨스·판타지·미스터리 등 여러 장르를 제작합니다. 리뷰어와 함께 만든 실제 플레이 영상으로 유튜브도 검토합니다.</dd>
     </dl>
    </div>
-   <p class="footnote"><b>집행 조건</b>서비스 공개, 광고와 연결 페이지의 매체별 정책 적합성, 가입 집계와 예산 승인을 확인합니다. 위 금액은 시험 예산과 계산 예시입니다. <a href="https://www.facebook.com/business/ads/review-policy-guidelines" target="_blank" rel="noopener noreferrer">메타 광고 심사 안내 ↗</a></p>
+   <p class="footnote"><b>집행 조건</b>공개 기능과 연결 페이지를 확인하고 유료 광고용 영상은 피 표현 없이 준비합니다. 성인 대상이어도 광고 및 연결 페이지 심사와 예산 승인이 필요합니다. <a href="https://www.secure.facebook.com/business/learn/lessons/advertising-standards-best-practices" target="_blank" rel="noopener noreferrer">메타</a> · <a href="https://support.google.com/adspolicy/answer/6023699" target="_blank" rel="noopener noreferrer">구글 정책</a></p>
   </div>
  </section>
  <section id="creators" aria-labelledby="cTitle">
