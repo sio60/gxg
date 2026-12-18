@@ -8,16 +8,17 @@ const toggle = $("#mode");
 const menu = $("#menuBtn");
 const steps = all("[data-step]");
 const panels = all(".step");
-const creatorIndex = sections.indexOf($("#creators"));
-let step = 0;
 function selectStep(index) {
-  step = index;
   steps.forEach((btn, i) => btn.setAttribute("aria-pressed", String(i === index)));
   panels.forEach((panel, i) => panel.hidden = i !== index);
 }
 steps.forEach((btn, i) => btn.addEventListener("click", () => {
   selectStep(i);
-  updateCounter();
+}));
+all("[data-detail]").forEach(btn => btn.addEventListener("click", () => {
+  selectStep(Number(btn.dataset.detail));
+  $("#details").showModal();
+  $("#details").scrollTop = 0;
 }));
 $("#copy").addEventListener("click", async e => {
   const btn = e.currentTarget;
@@ -57,22 +58,13 @@ function highlight(i) {
 }
 function updateCounter() {
   const i = current;
-  const before = i < creatorIndex ? 0 : i === creatorIndex ? step : steps.length - 1;
   const digits = value => String(value).padStart(2,"0");
-  $("#count").textContent = digits(i + 1 + before) + " / " + digits(sections.length + steps.length - 1);
+  $("#count").textContent = digits(i + 1) + " / " + digits(sections.length);
   $("#prev").disabled = i === 0;
   $("#next").disabled = i === sections.length-1;
 }
 function advance(direction) {
-  if (current === creatorIndex && steps[step + direction]) {
-    selectStep(step + direction);
-    updateCounter();
-    window.scrollTo(0,0);
-    return;
-  }
-  const next = current + direction;
-  if (next === creatorIndex) selectStep(direction > 0 ? 0 : steps.length - 1);
-  go(next);
+  go(current + direction);
 }
 function go(i, smooth = false) {
   if (!sections[i]) return;
@@ -85,7 +77,6 @@ function go(i, smooth = false) {
 all('a[href^="#"]').forEach(a => a.addEventListener("click", e => {
   if (e.metaKey || e.ctrlKey || e.shiftKey) return;
   e.preventDefault();
-  if (a.hash === "#creators") selectStep(0);
   go(sections.findIndex(s => s.id === a.hash.slice(1)),true);
 }));
 function track() {
