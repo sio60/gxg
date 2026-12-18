@@ -504,6 +504,162 @@ h2{text-wrap:balance}
  .benchGrid article p{font-size:16px}
  .benchStat{margin:14px 0}
 }
+/* Marketing presentation visual system */
+header{background:#121014;box-shadow:0 6px 24px #0002}
+header .brand{font-weight:850;letter-spacing:-.055em}
+#nav a{height:auto;padding:9px 7px;border-radius:6px;transition:color .2s}
+#nav a[aria-current]{background:#ffffff12;color:#fff}
+#nav a[aria-current]:after{bottom:3px;left:9px;right:9px;width:auto;height:2px;border-radius:100px}
+#nav{gap:clamp(1px,.4vw,8px)}
+#mode{box-shadow:0 2px 12px #0002;white-space:nowrap}
+.headingDot{color:#fb5666}
+.paper .headingDot{color:#bf2544}
+#campaign,#benchmark,#cases{--fg:#fff9f7;--sub:#cec5c9;--line:#ffffff27;--accent:#ff8192;color:var(--fg)}
+#campaign,#benchmark,#cases,#marketing,#ads{position:relative}
+#campaign{
+ background:radial-gradient(ellipse 58% 72% at 85% -10%,#512236 0%,#251522 38%, transparent 100%),#171319;
+}
+#campaign .displayBreak{display:none}
+#campaign h2,#marketing h2,#benchmark h2,#cases h2,#ads h2{letter-spacing:-.055em;font-weight:790}
+#campaign .routes{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:29px}
+#campaign .routes article{
+ display:flex;flex-direction:column;gap:0;min-height:0;
+ padding:21px 22px 24px;border:1px solid #ffffff21;border-radius:14px;
+ background:linear-gradient(135deg,#ffffff0d,#ffffff05);
+ box-shadow:0 10px 35px #00000012;
+}
+#campaign .routes article:first-child{background:radial-gradient(ellipse at 100% 0,#74293c90,transparent 80%),#38202a;border-color:#b35c6f6c}
+#campaign .routes article small{
+ display:grid;place-items:center;width:34px;height:34px;border-radius:8px;
+ font-weight:750;font-size:14px;color:#ffc2cb;background:#e4617830;margin:0 0 14px;letter-spacing:-.02em
+}
+#campaign .routes article h3{font-size:clamp(21px,1.8vw,29px);margin:0 0 7px;line-height:1.24}
+#campaign .routes article p{font-size:clamp(15px,1.13vw,19px);line-height:1.55}
+#campaign .footnote,#benchmark .footnote,#cases .footnote{border:0;border-radius:10px;background:#ffffff08;padding:12px 17px;font-size:clamp(13px,1.04vw,15px);margin-top:20px}
+#campaign .footnote b,#benchmark .footnote b,#cases .footnote b{color:#ffa4ae;white-space:nowrap}
+#marketing{
+ --fg:#211c20;--sub:#60545a;--line:#ded2d4;--accent:#ab1e40;
+ background:radial-gradient(ellipse 65% 70% at 100% 0,#f8e1e8a6,transparent 90%),#faf5f2
+}
+.marketingTable{border-collapse:separate;border-spacing:0 7px;margin-top:22px}
+.marketingTable thead th{border:0;color:#75616c;font-size:13px;font-weight:700;letter-spacing:-.008em;padding:0 15px 3px}
+.marketingTable tbody tr{border:0}
+.marketingTable tbody :is(td,th){padding:12px 15px;background:#fff;border-block:1px solid #e8dfe4}
+.marketingTable tbody th{font-size:1.01em;font-weight:730;border-left:3px solid #b62e50;border-top-left-radius:9px;border-bottom-left-radius:9px;white-space:nowrap}
+.marketingTable tbody td:nth-child(2){font-size:.88em;color:#ad2946;font-weight:720}
+.marketingTable tbody td:last-child{border-right:1px solid #e8dfe4;border-top-right-radius:9px;border-bottom-right-radius:9px;padding:12px 15px;color:#61515e;font-weight:620;background:#fbf7f9}
+.marketingTable tbody tr:nth-child(2) th{border-left-color:#a33c56}
+.marketingTable tbody tr:nth-child(3) th{border-left-color:#4c3a55}
+.marketingTable tbody tr:nth-child(4) th{border-left-color:#765064}
+.marketingTable tbody tr:nth-child(5) th{border-left-color:#5a546b}
+.marketingTable tbody tr:nth-child(6) th{border-left-color:#3b8868}
+#marketing .footnote,#ads .footnote{border:0;background:#eadce1;border-radius:10px;padding:11px 15px;font-size:clamp(13px,1vw,15px);margin-top:12px;color:#54444d}
+#marketing .footnote b,#ads .footnote b{color:#9f2340;white-space:nowrap}
+#benchmark{background:radial-gradient(ellipse 95% 80% at 85% 0,#332132,transparent 72%),#171319}
+.benchGrid{gap:0 16px;margin-top:30px}
+.benchGrid article{border:1px solid #ffffff20;border-radius:14px;padding:20px 23px;background:linear-gradient(145deg,#ffffff0a,#ffffff03)}
+.benchGrid article>small{display:block;background:#ffffff0f;color:#ffc1cb;border:1px solid #ffffff12;width:max-content;max-width:100%;padding:5px 11px;border-radius:6px;margin-bottom:15px;font-size:13px;font-weight:750;line-height:1.2}
+.benchGrid h3{margin-bottom:10px;font-size:clamp(22px,1.65vw,29px);line-height:1.22}
+.benchGrid article p{line-height:1.5;font-size:clamp(15px,1.12vw,19px)}
+.benchStat{background:#270f20;border:1px solid #ff8a9c24;border-radius:10px;padding:14px 15px;margin:16px 0}
+.benchStat strong{font-size:clamp(33px,3vw,48px);color:#ff899d}
+.benchStat span{font-size:13px;color:#d7c1ca}
+.benchTake{margin-top:0;padding-top:0;margin-bottom:15px}
+#benchmark .references{gap:5px 11px;align-items:start}
+#benchmark .references a,#cases .references a{font-size:12px;line-height:1.35;text-underline-offset:3px}
+#cases{background:radial-gradient(ellipse 65% 83% at 10% 5%,#39202a,transparent 82%),#181419}
+#cases .compare{gap:0 20px;margin-top:32px}
+#cases .compare article{padding:22px 26px;border:1px solid #ffffff24;border-radius:14px;background:linear-gradient(145deg,#ffffff0b,#ffffff03)}
+#cases .compare article small{color:#ffa4b2;font-weight:750;font-size:14px;margin-bottom:12px}
+#cases .compare h3{font-size:clamp(23px,2vw,32px);margin-bottom:12px}
+#cases .compare article p{font-size:clamp(16px,1.15vw,20px)}
+#cases .compare .adapt{background:#3b2131;border:1px solid #f992a72a;border-radius:9px;padding:13px 15px;margin:0 0 14px}
+#cases .compare .adapt b{color:#ffb1c1;margin-bottom:5px}
+#ads{--fg:#241c20;--sub:#63545f;--line:#dccdd1;--accent:#a52240;background:radial-gradient(ellipse 78% 74% at 100% 0,#ecdee9,transparent 90%),#f5eeeb}
+#ads .adTest{gap:3%;grid-template-columns:.95fr 1.05fr;margin-top:30px;align-items:stretch}
+#ads .adCreative{background:linear-gradient(145deg,#381c2a,#271a27);border-radius:15px;padding:22px 25px;color:white;box-shadow:0 12px 30px #531e3120}
+#ads .adCreative small{color:#ffb5c2;font-weight:750}
+#ads .adCreative strong{font-size:clamp(20px,1.5vw,28px)}
+#ads .adCreative div p{color:#eadce4;font-size:clamp(13px,1vw,16px)}
+#ads .creativeNote{color:#d9b9c8;font-size:13px}
+#ads .adTest dl{margin:0;border:1px solid #e4d6db;border-radius:15px;background:#fffcfd;padding:23px 27px}
+#ads .adTest dt{color:#401e30;font-weight:760;font-size:clamp(18px,1.45vw,24px)}
+#ads .adTest dd{color:#63535e;font-size:clamp(15px,1.13vw,19px);line-height:1.57}
+#ads .adTest dd+dt{border-top-color:#e5d7db}
+#ads .footnote a{color:#8e2445}
+@media(min-width:901px){
+ .present #marketing .inner{padding-block:24px 72px}
+ .present .marketingTable{border-spacing:0 4px;margin-top:17px}
+ .present .marketingTable tbody :is(td,th){padding:8px 14px}
+ .present #marketing .footnote{margin-top:8px}
+}
+@media(min-width:901px) and (max-height:850px){
+ .present #marketing .inner{padding-block:20px 65px}
+ .present #campaign .routes{gap:10px;margin-top:19px}
+ .present #campaign .routes article{padding:14px 16px}
+ .present #campaign .routes article small{width:27px;height:27px;font-size:12px;margin-bottom:8px}
+ .present #campaign .routes article h3{font-size:22px;margin-bottom:5px}
+ .present #campaign .routes article p{font-size:15px;line-height:1.4}
+ .present #campaign .footnote,.present #benchmark .footnote,.present #cases .footnote{margin-top:12px;padding:9px 12px}
+ .present .marketingTable{border-spacing:0 4px;margin-top:15px}
+ .present .marketingTable tbody :is(td,th){padding:6px 12px;font-size:15px;line-height:1.35}
+ .present .marketingTable tbody td:nth-child(2),.present .marketingTable tbody td:last-child{font-size:13px}
+ .present .marketingTable thead th{padding-inline:12px;font-size:12px}
+ .present .benchGrid{gap:0 11px;margin-top:19px}
+ .present .benchGrid article{padding:13px 14px}
+ .present .benchGrid article>small{margin-bottom:7px;padding:4px 8px}
+ .present .benchGrid h3{font-size:22px;margin-bottom:6px}
+ .present .benchGrid article p{font-size:15px;line-height:1.4}
+ .present .benchStat{margin:10px 0;padding:9px 12px}
+ .present .benchStat strong{font-size:36px}
+ .present .benchTake{margin-bottom:9px}
+ .present #cases .compare{margin-top:20px}
+ .present #cases .compare article{padding:16px 19px}
+ .present #cases .compare article p{font-size:15px}
+ .present #cases .compare .adapt{padding:10px 12px}
+ .present #cases .compare h3{font-size:24px}
+ .present #cases .compare article small{margin-bottom:8px}
+ .present #ads .adTest{margin-top:18px}
+ .present #ads .adCreative,.present #ads .adTest dl{padding:15px 18px}
+ .present #ads .adTest dd{font-size:15px;line-height:1.4}
+ .present #ads .adTest dt{font-size:19px}
+ .present #ads .adCreative div p,.present #ads .creativeNote{font-size:13px}
+ .present #ads .footnote{margin-top:10px;padding:8px 11px}
+}
+@media(max-width:1100px) and (min-width:901px){
+ #nav{gap:0}
+ #nav a{font-size:12px;padding:9px 5px}
+}
+@media(max-width:900px){
+ #nav a{padding:10px 13px;margin:2px 0;font-size:16px}
+ #nav a[aria-current]:after{display:none}
+ #campaign .routes{grid-template-columns:1fr 1fr;gap:12px}
+ #campaign .routes article{padding:20px 17px}
+ #campaign .routes article h3{font-size:21px}
+ #campaign .routes article p{font-size:16px}
+ #marketing .marketingTable{border-spacing:0}
+ .marketingTable tbody tr{grid-template-columns:1fr auto;gap:9px 13px;background:#fff;margin-bottom:10px;border:1px solid #e0d4db;border-radius:11px;padding:15px}
+ .marketingTable tbody tr:first-child{border-top:1px solid #e0d4db}
+ .marketingTable tbody tr :is(td,th):nth-child(n){border:0;padding:0;background:none;font-size:15px}
+ .marketingTable tbody tr th:nth-child(1){color:#282128;font-size:17px}
+ .marketingTable tbody tr td:last-child{border-radius:0;padding-top:8px;border-top:1px solid #eee2e9;font-size:13px}
+ .benchGrid{gap:12px}
+ .benchGrid article{padding:21px}
+ .benchStat strong{font-size:43px}
+ #cases .compare{gap:15px}
+ #cases .compare article{padding:21px}
+ #ads .adTest{grid-template-columns:1fr;gap:16px}
+ #ads .adCreative,#ads .adTest dl{padding:20px}
+}
+@media(max-width:570px){
+ #campaign .routes{grid-template-columns:1fr}
+ #campaign .routes article{display:grid;grid-template-columns:auto 1fr;gap:5px 13px}
+ #campaign .routes article small{grid-row:1/span 2;margin:0;align-self:start}
+ #campaign .routes article h3{grid-column:2}
+ #campaign .routes article p{grid-column:2}
+ #campaign .routes article h3{margin-bottom:1px}
+}
+
 @media print{.reelIcon,.reelLabel span{display:none}}
 
 @media print{
